@@ -1,0 +1,5 @@
+outs:
+- md5: ee0ff0e5d222ceaee536dfd847259c63
+  size: 2153
+  hash: md5
+  path: decision_tree.pkl

@@ -1,0 +1,5 @@
+[core]
+    remote = storage
+['remote "storage"']
+    url = gdrive://1o-Kc81TiP9xXQvyURv_hbTRRAk4sO2kL
+    gdrive_use_service_account = false
