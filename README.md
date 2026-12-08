@@ -141,3 +141,27 @@ python src/train_models.py
 Zohaib Raza
 
 GitHub: https://github.com/zohaib12342
+
+
+ Screenshots and Project Evidence
+
+ 1. Data Preprocessing
+![Data Preprocessing](screenshots/data_preprocessing.png)
+
+ Model Training
+![Model Training](screenshots/model_training.png)
+
+ 3. Model Evaluation and Comparison
+![Model Comparison](screenshots/model_comparison.png)
+
+ 4. DVC Tracking
+![DVC Tracking](screenshots/dvc_tracking.png)
+
+ 5. Successful DVC Push
+![DVC Push](screenshots/dvc_push.png)
+
+ 6. DVC Verification
+![DVC Verification](screenshots/dvc_verification.png)
+
+ 7. GitHub Repository
+![GitHub Repository](screenshots/github_repository.png)
